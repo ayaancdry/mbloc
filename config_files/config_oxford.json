@@ -1,0 +1,50 @@
+{
+    "data": {
+      "dataset_type": "oxford",
+      "oxford_root": "/home/ayaan/Radar_RobotCar",
+      "train_sequences": [
+        "2019-01-11-14-02-26",
+        "2019-01-14-12-05-52",
+        "2019-01-14-14-48-55",
+        "2019-01-18-15-20-12"
+      ],
+      "val_sequences": [
+        "2019-01-18-14-14-42"
+      ],
+      "num_planes": 8,
+      "grid_size": 512,
+      "max_points_per_cloud": 4096
+    },
+    "model": {
+      "num_planes": 8,
+      "grid_size": 512,
+      "block_type": "basic",
+      "use_cbam": true
+    },
+    "testing": {
+      "ransac_threshold": 5.0,
+      "num_workers": 16,
+      "batch_chunk_size": 8,
+      "max_points": 2000,
+      "max_iter": 10000,
+      "confidence": 0.95
+    },
+    "training": {
+      "num_epochs": 250,
+      "batch_size": 12,
+      "learning_rate": 0.003,
+      "weight_decay": 1e-6,
+      "grad_clip": 10.0,
+      "num_workers": 5,
+      "use_augmentation": true,
+      "log_interval": 100,
+      "output_dir": "./outputs_oxford",
+      "resume_from": "",
+      "lr_decay_factor": 0.85,
+      "lr_step_size": 20,
+      "use_kl_loss": true,
+      "kl_weight": 0.0001
+    },
+    "description": "MBLoc training on Oxford RobotCar dataset. Train: 11-14-02-26, 14-12-05-52, 14-14-48-55, 18-15-20-12. Test: 15-13-06-37, 17-14-03-00, 18-14-14-42."
+  }
+  

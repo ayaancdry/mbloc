@@ -1,0 +1,37 @@
+# Model outputs and checkpoints
+outputs*/
+outputs_*/
+trajectory*/
+Testing_Logs/
+Testing Logs/
+
+# Logs
+*.out
+training_log.txt
+test_log*.txt
+test_*.txt
+*.txt
+
+# Checkpoints and large data
+*.pth
+*.npz
+*.h5
+*.tar
+*.tar.gz
+
+# Raw sensor data
+sensor_data/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Visualization outputs
+visualisation/outputs/
+outputs/visualisation/
+trajectory_visualizations*/
+trajectory_paths_server*/
+visualisationcloud/
+vis_animation/

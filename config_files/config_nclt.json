@@ -1,0 +1,61 @@
+{
+  "data": {
+    "dataset_type": "nclt",
+    "nclt_root": "/home/ayaan/NCLT",
+    "train_sequences": [
+      "2012-02-18",
+      "2012-02-02",
+      "2012-05-11",
+      "2012-01-22"
+    ],
+    "val_sequences": [
+      "2012-02-12"
+    ],
+    "bounds_zyx": [
+      -11,
+      1,
+      -55,
+      60,
+      -40,
+      40
+    ],
+    "num_planes": 10,
+    "grid_size": 256,
+    "max_points_per_cloud": 100000
+  },
+  "model": {
+    "num_planes": 10,
+    "grid_size": 256,
+    "block_type": "basic",
+    "use_cbam": true
+  },
+  "ransac": {
+    "threshold": 4.0,
+    "max_points": 2000,
+    "max_iter": 10000,
+    "confidence": 0.95
+  },
+  "latency_benchmark": {
+    "warmup_frames": 50,
+    "num_frames": 1000,
+    "num_workers": 0,
+    "use_augmentation": false
+  },
+  "training": {
+    "num_epochs": 200,
+    "batch_size": 8,
+    "learning_rate": 0.003,
+    "weight_decay": 1e-6,
+    "grad_clip": 10.0,
+    "num_workers": 8,
+    "use_augmentation": true,
+    "log_interval": 100,
+    "output_dir": "./outputs_nclt",
+    "resume_from": "",
+    "lr_decay_factor": 0.85,
+    "lr_step_size": 20,
+    "use_kl_loss": true,
+    "kl_weight": 0.0001
+  },
+  "description": "Configuration for MBLoc on NCLT dataset. Predicts per-plane delta coordinates (world - lidar) for 6DOF pose estimation."
+}

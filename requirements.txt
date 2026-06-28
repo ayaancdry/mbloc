@@ -1,0 +1,18 @@
+# Tested with conda (Python 3.10, CUDA 12.8).
+#
+# 1) Install PyTorch first (CUDA 12.8 build used for training):
+#    pip install torch==2.10.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+#
+# 2) Then install the rest:
+#    pip install -r requirements.txt
+
+numpy==2.2.6
+tqdm==4.67.2
+tensorboard==2.20.0
+h5py==3.15.1
+scipy==1.15.3
+pandas==2.3.1
+transforms3d==0.4.2
+open3d==0.19.0
+matplotlib==3.10.5
+pillow==12.1.1
